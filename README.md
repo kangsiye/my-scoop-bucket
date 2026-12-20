@@ -1,8 +1,8 @@
 # my-scoop-bucket
 
-[![Tests](https://github.com/kangshiyi/my-scoop-bucket/actions/workflows/ci.yml/badge.svg)](https://github.com/kangshiyi/my-scoop-bucket/actions/workflows/ci.yml)
+[![Tests](https://github.com/kangsiye/my-scoop-bucket/actions/workflows/ci.yml/badge.svg)](https://github.com/kangsiye/my-scoop-bucket/actions/workflows/ci.yml)
 
-这是 [kangshiyi](https://github.com/kangshiyi) 的个人 [Scoop](https://scoop.sh) bucket，用来维护和安装自己需要的 Windows 软件。
+这是 [kangsiye](https://github.com/kangsiye) 的个人 [Scoop](https://scoop.sh) bucket，用来维护和安装自己需要的 Windows 软件。
 
 ## 可用软件
 
@@ -19,7 +19,7 @@
 当前电脑已经安装 Scoop，并已添加此 bucket。在其他电脑上，请先在 PowerShell 中运行：
 
 ```powershell
-scoop bucket add my-scoop-bucket https://github.com/kangshiyi/my-scoop-bucket
+scoop bucket add my-scoop-bucket https://github.com/kangsiye/my-scoop-bucket
 ```
 
 以后要刷新 bucket 索引，运行 `scoop update`。
