@@ -1,13 +1,17 @@
 {
-    "version": "7.50.9",
+    "version": "8.11.12",
     "description": "飞书 - 新一代企业协作平台",
     "homepage": "https://www.feishu.cn/",
     "license": {
         "identifier": "Proprietary",
         "url": "https://www.feishu.cn/terms"
     },
-    "url": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/b829f649/Feishu-win32_x64-7.50.9-signed.exe#/dl.7z",
-    "hash": "8464E7FA204E84B5B0EABDFC7932B20AC4D37AF838E48303A289E71AD270467D",
+    "architecture": {
+        "64bit": {
+            "url": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/cdd43d1a/Feishu-win32_x64-8.11.12-signed.exe#/dl.7z",
+            "hash": "8812e3310a50dea39cbcb9c3d1c096928fe09af7d630f21899941f5aa25c6c73"
+        }
+    },
     "shortcuts": [
         [
             "feishu.exe",
@@ -15,14 +19,19 @@
         ]
     ],
     "checkver": {
-        "url": "https://www.feishu.cn/api/downloads/version",
-        "jsonpath": "$.windows.version"
+        "url": "https://www.feishu.cn/api/downloads",
+        "jsonpath": "$.versions.Windows_x64.download_link",
+        "regex": "/obj/ee-appcenter/(?<id>[0-9a-f]+)/Feishu-win32_x64-([0-9.]+)-signed\\.exe"
     },
     "autoupdate": {
-        "url": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/$matchId/Feishu-$matchArch-$version-signed.exe#/dl.7z",
-        "hash": {
-            "url": "https://www.feishu.cn/api/downloads",
-            "jp": "$.versions.Windows.hash"
+        "architecture": {
+            "64bit": {
+                "url": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/$matchId/Feishu-win32_x64-$version-signed.exe#/dl.7z",
+                "hash": {
+                    "url": "https://www.feishu.cn/api/downloads",
+                    "jsonpath": "$.versions.Windows_x64.hash"
+                }
+            }
         }
     }
 }
