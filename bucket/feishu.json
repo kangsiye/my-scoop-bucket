@@ -1,5 +1,5 @@
 {
-    "version": "8.12.7",
+    "version": "8.13.8",
     "description": "飞书 - 新一代企业协作平台",
     "homepage": "https://www.feishu.cn/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/651175d9/Feishu-win32_x64-8.12.7-signed.exe#/dl.7z",
-            "hash": "md5:97dd08bd8f0b7d70b34605416c4f8e91"
+            "url": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/254fb2db/Feishu-win32_x64-8.13.8-signed.exe#/dl.7z",
+            "hash": "md5:dce00bf791b96ef180d4c8a799ab3d2a"
         }
     },
     "shortcuts": [
